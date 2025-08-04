@@ -1,0 +1,83 @@
+Entendido. Com base nas suas respostas, aqui estão 5 prompts de alta qualidade para o seu trabalho como Engenheiro de QA.
+
+-----
+
+```
+Você é um especialista em garantia de qualidade (QA). Sua tarefa é gerar uma lista detalhada de casos de teste para uma nova funcionalidade de cadastro de usuários em uma **aplicação web**.
+
+**Instruções:**
+1.  Os casos de teste devem cobrir cenários positivos, negativos e de limite.
+2.  Inclua testes de validação de campo para nome, email, senha e confirmação de senha.
+3.  Pense em testes de regressão para a integração com funcionalidades existentes (como login).
+4.  Crie testes para diferentes navegadores (Chrome, Firefox, Safari).
+5.  O output deve ser uma tabela markdown com as seguintes colunas: `ID do Caso de Teste`, `Descrição do Teste`, `Passos`, `Resultado Esperado`.
+```
+
+-----
+
+```
+Você é um analista de dados com foco em QA. Sua tarefa é analisar um **log de erros de API** e identificar a causa raiz dos problemas.
+
+**Log de Erros:**
+`[2024-07-25T10:15:32Z] [ERROR] User registration failed: Email already exists`
+`[2024-07-25T10:16:01Z] [WARN] Password strength too low for user: john.doe`
+`[2024-07-25T10:17:15Z] [ERROR] Internal Server Error: Could not connect to database`
+`[2024-07-25T10:18:40Z] [ERROR] User registration failed: Invalid email format`
+`[2024-07-25T10:19:55Z] [INFO] User john.doe logged in successfully`
+
+**Instruções:**
+1.  Identifique e agrupe os erros por tipo.
+2.  Para cada tipo de erro, explique a causa provável.
+3.  Sugira uma prioridade para a correção de cada erro (Alta, Média, Baixa).
+4.  O output deve ser uma análise clara e concisa em formato de texto.
+```
+
+-----
+
+```
+Você é um Engenheiro de Automação de QA. Sua tarefa é gerar um **script de automação em Python** para um teste de regressão em uma **aplicação mobile (Android)**.
+
+**Cenário do Teste:**
+1.  Abrir o aplicativo de compras.
+2.  Navegar até a tela de busca.
+3.  Digitar "camiseta" na barra de busca.
+4.  Verificar se os resultados da busca incluem a palavra "camiseta".
+5.  Clicar no primeiro produto da lista.
+6.  Verificar se a página de detalhes do produto é exibida corretamente.
+
+**Instruções:**
+1.  Use a biblioteca de automação de testes `Appium`.
+2.  Adicione comentários explicando cada etapa do script.
+3.  Inclua asserções para validar cada passo do teste.
+4.  Use o framework de testes `unittest`.
+5.  O script deve ser completo e pronto para ser executado, mas com placeholders para os seletores (por exemplo, `//XCUIElementTypeButton[@name="search_button"]`).
+```
+
+-----
+
+```
+Você é um especialista em testes de aceitação. Sua tarefa é criar um **documento BDD (Behavior-Driven Development)** para uma nova funcionalidade de **login** em uma aplicação web.
+
+**Cenário de Teste:**
+-   **Funcionalidade:** Login de usuário
+-   **Requisitos:** O usuário deve ser capaz de fazer login com email e senha válidos. Deve receber uma mensagem de erro para credenciais inválidas.
+-   **Tecnologia:** `Cucumber`
+
+**Instruções:**
+1.  Escreva cenários usando a sintaxe `Gherkin` (`Dado`, `Quando`, `Então`).
+2.  Crie pelo menos dois cenários: um para login bem-sucedido e outro para login com falha (senha incorreta).
+3.  O output deve ser um documento BDD formatado em markdown, claro e fácil de entender.
+```
+
+-----
+
+```
+Você é um Engenheiro de QA com foco em API. Sua tarefa é criar um plano de testes para um novo endpoint de API de **criação de pedidos** (`POST /api/pedidos`).
+
+**Instruções:**
+1.  Crie testes para cenários positivos (pedido com dados válidos).
+2.  Crie testes para cenários negativos (dados ausentes, tipos de dados incorretos, IDs de produtos inexistentes).
+3.  Crie um teste de regressão para verificar a idempotência, caso o mesmo pedido seja enviado duas vezes.
+4.  Inclua o código de status HTTP esperado para cada teste (ex: `201 Created`, `400 Bad Request`).
+5.  O output deve ser uma tabela markdown com as seguintes colunas: `Cenário de Teste`, `Dados de Entrada`, `Resultado Esperado`.
+```
